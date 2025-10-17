@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "compounds": [
+    {
+      "name": "Run All",
+      "configurations": ["Launch WebApp", "Launch WebAppClient"]
+    }
+  ],
+  "configurations": [
+    {
+      "name": "Launch WebApp",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "run-webapi",
+      "program": "${workspaceFolder}/WebApp/bin/Debug/net9.0/WebApp.dll",
+      "cwd": "${workspaceFolder}/WebApp",
+      "stopAtEntry": false
+    },
+    {
+      "name": "Launch WebAppClient",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "run-client",
+      "program": "${workspaceFolder}/WebAppClient/bin/Debug/net9.0/WebAppClient.dll",
+      "cwd": "${workspaceFolder}/WebAppClient",
+      "stopAtEntry": false
+    }
+  ]
+}
